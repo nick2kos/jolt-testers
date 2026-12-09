@@ -1,0 +1,72 @@
+{
+ "score": 8,
+ "score_exact": 7.7,
+ "sub_scores": {
+  "stability": 6.3,
+  "usability": 7.9,
+  "completeness": 8.5,
+  "coach": 7.9
+ },
+ "issues": [
+  {
+   "title": "Coach: το «ένα μήνυμα τη φορά ανά χρήστη» παρακάμπτεται (check και set χωρίζονται από await)· 23/25 διπλά κλικ στέλνουν 2 κλήσεις στο Groq και μετράνε 2 φορές στο 40/24ω",
+   "severity": "major",
+   "screen": "Coach",
+   "screens": []
+  },
+  {
+   "title": "Φωτογραφία: ίδιο race· το όριο 10/μέρα ξεπερνιέται με ταυτόχρονα αιτήματα (9 χρησιμοποιημένα + 6 ταυτόχρονα → έως 15)",
+   "severity": "major",
+   "screen": "Φωτογραφία",
+   "screens": []
+  },
+  {
+   "title": "Φωτογραφία: σύνθετο πιάτο (μουσακάς) +80% θερμίδες και αναγνώριση ως «μπακλαβάς»",
+   "severity": "major",
+   "screen": "Φωτογραφία",
+   "screens": []
+  },
+  {
+   "title": "Reset: χωρίς MAIL_PROVIDER στο Render ο χρήστης δεν θα πάρει ποτέ σύνδεσμο ενώ βλέπει «θα λάβεις σύνδεσμο»",
+   "severity": "minor",
+   "screen": "Reset",
+   "screens": []
+  },
+  {
+   "title": "Reset: 4η αίτηση μέσα στην ώρα για το ίδιο email αγνοείται σιωπηλά (3 mail/ώρα)",
+   "severity": "minor",
+   "screen": "Reset",
+   "screens": []
+  },
+  {
+   "title": "Κλείδωμα λογαριασμού 8 αποτυχίες/15' και IP 30/15': επιτρέπει σε τρίτους να κλειδώνουν λογαριασμό/κοινή IP· χωρίς τρόπο ξεκλειδώματος",
+   "severity": "minor",
+   "screen": "Login",
+   "screens": []
+  },
+  {
+   "title": "Δεν υπάρχει επιβεβαίωση email στην εγγραφή· εγγραφή με υπάρχον email δίνει 409 (εντοπισμός λογαριασμών)",
+   "severity": "minor",
+   "screen": "Signup",
+   "screens": []
+  },
+  {
+   "title": "Κωδικοί >72 bytes: ό,τι είναι μετά το 72ο byte αγνοείται (bcrypt)",
+   "severity": "minor",
+   "screen": "Signup",
+   "screens": []
+  },
+  {
+   "title": "Λείπουν security headers στο live (CSP, HSTS, X-Frame-Options)",
+   "severity": "cosmetic",
+   "screen": "Όλα",
+   "screens": []
+  },
+  {
+   "title": "Ο coach ζητά στοιχεία προφίλ αντί για νούμερα όταν το προφίλ είναι άδειο",
+   "severity": "cosmetic",
+   "screen": "Coach",
+   "screens": []
+  }
+ ]
+}

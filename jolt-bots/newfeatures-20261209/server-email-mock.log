@@ -1,0 +1,58 @@
+Jolt on :3411 · push off · USDA key set (40 chars)
+DB ok as fitapp_app
+USDA probe ok 20 items
+SyntaxError: Unexpected end of JSON input
+    at JSON.parse (<anonymous>)
+    at parse (/workspace/fitapp/node_modules/body-parser/lib/types/json.js:93:21)
+    at /workspace/fitapp/node_modules/body-parser/lib/read.js:194:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)
+    at invokeCallback (/workspace/fitapp/node_modules/raw-body/index.js:238:16)
+    at done (/workspace/fitapp/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/workspace/fitapp/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:514:28)
+    at endReadableNT (node:internal/streams/readable:1783:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  expose: true,
+  statusCode: 400,
+  status: 400,
+  body: '{"email":',
+  type: 'entity.parse.failed'
+}
+groq retry 1 1242ms
+groq ok openai/gpt-oss-20b attempts 5 retries 1 waited 2150ms
+groq retry 1 1058ms
+groq retry 2 1555ms
+groq retry 3 2685ms
+groq failed 429 attempts 12 waited 7718ms HTTP 429
+groq retry 1 812ms
+groq retry 2 1247ms
+groq retry 3 2672ms
+groq failed 429 attempts 9 waited 6538ms HTTP 429
+groq retry 1 596ms
+groq retry 2 1668ms
+groq retry 3 2930ms
+groq failed 429 attempts 7 waited 6403ms HTTP 429
+groq retry 1 679ms
+groq retry 2 1087ms
+groq retry 3 2597ms
+groq failed 500 attempts 12 waited 6773ms HTTP 500
+groq ok openai/gpt-oss-20b attempts 2 retries 0 waited 303ms
+groq retry 1 1017ms
+groq retry 2 1862ms
+groq retry 3 2452ms
+groq failed 429 attempts 12 waited 7747ms HTTP 429
+Jolt on :3411 · push off · USDA key set (40 chars)
+DB ok as fitapp_app
+USDA probe ok 20 items
+groq ok openai/gpt-oss-20b attempts 2 retries 0 waited 3710ms
+groq ok openai/gpt-oss-20b attempts 2 retries 0 waited 4003ms
+groq ok openai/gpt-oss-20b attempts 2 retries 0 waited 4301ms
+groq ok openai/gpt-oss-20b attempts 2 retries 0 waited 4599ms
+groq retry 1 1043ms
+groq retry 2 1457ms
+groq retry 3 2551ms
+groq failed 429 attempts 12 waited 7463ms HTTP 429
+groq retry 1 1230ms
+groq retry 2 1543ms
+groq retry 3 2295ms
+groq failed 429 attempts 12 waited 7484ms HTTP 429

@@ -1,0 +1,57 @@
+Jolt on :3421 · push off · USDA key set (40 chars)
+DB ok as fitapp_app
+USDA probe ok 20 items
+photo_estimate {"uid":172,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":11,"image_bytes":116162,"day":"2026-12-09","items":2,"matched":1}
+groq retry 1 1055ms
+groq retry 2 1181ms
+groq retry 3 3863ms
+photo_estimate {"uid":172,"model":"qwen/qwen3.8-27b","outcome":"groq_failed","counted":false,"status":429,"attempts":4,"latency_ms":6117,"cause":"HTTP 429"}
+groq retry 1 842ms
+groq retry 2 1957ms
+groq retry 3 3641ms
+photo_estimate {"uid":172,"model":"qwen/qwen3.8-27b","outcome":"groq_failed","counted":false,"status":500,"attempts":4,"latency_ms":6461,"cause":"HTTP 500"}
+photo_estimate {"uid":172,"model":"qwen/qwen3.8-27b","outcome":"unreadable","counted":false,"prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":5,"image_bytes":178102,"day":"2026-12-09"}
+photo_estimate {"uid":172,"model":"qwen/qwen3.8-27b","outcome":"no_food","counted":false,"prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":4,"image_bytes":178102,"day":"2026-12-09","items":0}
+usda search failed 403 HTTP 403
+photo_estimate {"uid":172,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":3,"image_bytes":178102,"day":"2026-12-09","items":1,"matched":0}
+photo_estimate {"uid":172,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":4,"image_bytes":178102,"day":"2026-12-09","items":2,"matched":1}
+photo_estimate {"uid":172,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":3,"image_bytes":166232,"day":"2026-12-09","items":2,"matched":1}
+photo_estimate {"uid":172,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":4,"image_bytes":169428,"day":"2026-12-09","items":2,"matched":1}
+photo_estimate {"uid":172,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":3,"image_bytes":105173,"day":"2026-12-09","items":2,"matched":1}
+photo_estimate {"uid":172,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":3,"image_bytes":116162,"day":"2026-12-09","items":2,"matched":1}
+photo_estimate {"uid":172,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":4,"image_bytes":178102,"day":"2026-12-09","items":2,"matched":1}
+photo_estimate {"uid":172,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":4,"image_bytes":166232,"day":"2026-12-09","items":2,"matched":1}
+photo_estimate {"uid":172,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":5,"image_bytes":169428,"day":"2026-12-09","items":2,"matched":1}
+photo_estimate {"uid":172,"model":"qwen/qwen3.8-27b","outcome":"limit","used":10,"limit":10,"day":"2026-12-09"}
+photo_estimate {"uid":172,"model":"qwen/qwen3.8-27b","outcome":"limit","used":10,"limit":10,"day":"2026-12-09"}
+photo_estimate {"uid":173,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":4,"image_bytes":178102,"day":"2026-12-09","items":2,"matched":1}
+photo_estimate {"uid":172,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":4,"image_bytes":178102,"day":"2026-12-09","items":2,"matched":1}
+photo_estimate {"uid":174,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":1205,"image_bytes":178102,"day":"2026-12-09","items":2,"matched":1}
+photo_estimate {"uid":175,"model":"qwen/qwen3.8-27b","outcome":"limit","used":10,"limit":10,"day":"2026-12-09"}
+photo_estimate {"uid":177,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":4,"image_bytes":116162,"day":"2026-12-09","items":2,"matched":1}
+groq retry 1 1140ms
+groq retry 2 1257ms
+groq retry 3 3291ms
+photo_estimate {"uid":177,"model":"qwen/qwen3.8-27b","outcome":"groq_failed","counted":false,"status":429,"attempts":4,"latency_ms":5705,"cause":"HTTP 429"}
+groq retry 1 727ms
+groq retry 2 1030ms
+groq retry 3 3822ms
+photo_estimate {"uid":177,"model":"qwen/qwen3.8-27b","outcome":"groq_failed","counted":false,"status":500,"attempts":4,"latency_ms":5597,"cause":"HTTP 500"}
+photo_estimate {"uid":177,"model":"qwen/qwen3.8-27b","outcome":"unreadable","counted":false,"prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":4,"image_bytes":178102,"day":"2026-12-09"}
+photo_estimate {"uid":177,"model":"qwen/qwen3.8-27b","outcome":"no_food","counted":false,"prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":4,"image_bytes":178102,"day":"2026-12-09","items":0}
+usda search failed 403 HTTP 403
+photo_estimate {"uid":177,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":4,"image_bytes":178102,"day":"2026-12-09","items":1,"matched":0}
+photo_estimate {"uid":177,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":4,"image_bytes":178102,"day":"2026-12-09","items":2,"matched":1}
+photo_estimate {"uid":177,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":4,"image_bytes":166232,"day":"2026-12-09","items":2,"matched":1}
+photo_estimate {"uid":177,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":3,"image_bytes":169428,"day":"2026-12-09","items":2,"matched":1}
+photo_estimate {"uid":177,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":3,"image_bytes":105173,"day":"2026-12-09","items":2,"matched":1}
+photo_estimate {"uid":177,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":5,"image_bytes":116162,"day":"2026-12-09","items":2,"matched":1}
+photo_estimate {"uid":177,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":4,"image_bytes":178102,"day":"2026-12-09","items":2,"matched":1}
+photo_estimate {"uid":177,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":3,"image_bytes":166232,"day":"2026-12-09","items":2,"matched":1}
+photo_estimate {"uid":177,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":4,"image_bytes":169428,"day":"2026-12-09","items":2,"matched":1}
+photo_estimate {"uid":177,"model":"qwen/qwen3.8-27b","outcome":"limit","used":10,"limit":10,"day":"2026-12-09"}
+photo_estimate {"uid":177,"model":"qwen/qwen3.8-27b","outcome":"limit","used":10,"limit":10,"day":"2026-12-09"}
+photo_estimate {"uid":178,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":3,"image_bytes":178102,"day":"2026-12-09","items":2,"matched":1}
+photo_estimate {"uid":177,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":3,"image_bytes":178102,"day":"2026-12-09","items":2,"matched":1}
+photo_estimate {"uid":179,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2500,"completion_tokens":20,"total_tokens":2550,"attempts":1,"retries":0,"latency_ms":1207,"image_bytes":178102,"day":"2026-12-09","items":2,"matched":1}
+photo_estimate {"uid":180,"model":"qwen/qwen3.8-27b","outcome":"limit","used":10,"limit":10,"day":"2026-12-09"}

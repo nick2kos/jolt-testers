@@ -1,0 +1,46 @@
+{
+ "bot-a": {
+  "groq": {
+   "pass": 17,
+   "fail": 0,
+   "info": 3
+  },
+  "email": {
+   "pass": 50,
+   "fail": 1,
+   "info": 2
+  },
+  "photo": {
+   "pass": 29,
+   "fail": 0,
+   "info": 2
+  },
+  "coach": {
+   "pass": 4,
+   "fail": 1,
+   "info": 0
+  }
+ },
+ "bot-b": {
+  "groq": {
+   "pass": 15,
+   "fail": 1,
+   "info": 3
+  },
+  "email": {
+   "pass": 39,
+   "fail": 1,
+   "info": 4
+  },
+  "photo": {
+   "pass": 28,
+   "fail": 3,
+   "info": 2
+  },
+  "coach": {
+   "pass": 2,
+   "fail": 0,
+   "info": 0
+  }
+ }
+}

@@ -1,0 +1,402 @@
+{
+ "bot": "bot-a",
+ "rows": [
+  {
+   "bot": "bot-a",
+   "feature": "email",
+   "id": "E1",
+   "title": "/api/auth-config → email:true, pwMin:8",
+   "status": "pass",
+   "detail": "{\"email\":true,\"pwMin\":8}",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "email",
+   "id": "E2",
+   "title": "Άκυρα email απορρίπτονται (400)",
+   "status": "pass",
+   "detail": "",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "email",
+   "id": "E3",
+   "title": "Κωδικός 7 χαρακτήρων → 400 με ελληνικό μήνυμα",
+   "status": "pass",
+   "detail": "400 Ο κωδικός πρέπει να έχει τουλάχιστον 8 χαρακτήρες",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "email",
+   "id": "E4",
+   "title": "Εγγραφή με email → 200, username από το email, session cookie",
+   "status": "pass",
+   "detail": "200 username=anastasia.7f213e",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "email",
+   "id": "E4b",
+   "title": "Cookie sid: HttpOnly + SameSite=Lax",
+   "status": "pass",
+   "detail": "sid=…; Max-Age=5184000; Path=/; Expires=Sun, 07 Feb 2027 13:22:38 GMT; HttpOnly; SameSite=Lax",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "email",
+   "id": "E4c",
+   "title": "Πίσω από HTTPS proxy το cookie είναι Secure",
+   "status": "pass",
+   "detail": "sid=…; Max-Age=5184000; Path=/; Expires=Sun, 07 Feb 2027 13:22:38 GMT; HttpOnly; Secure; SameSite=Lax",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "email",
+   "id": "E5",
+   "title": "Μετά την εγγραφή το /api/me δουλεύει και δείχνει email σε μικρά",
+   "status": "pass",
+   "detail": "200 email=anastasia.7f213e@example.test",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "email",
+   "id": "E6",
+   "title": "Διπλό email (ίδιο email) → 409",
+   "status": "pass",
+   "detail": "409 Υπάρχει ήδη λογαριασμός με αυτό το email",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "email",
+   "id": "E6",
+   "title": "Διπλό email (κεφαλαία/μικρά) → 409",
+   "status": "pass",
+   "detail": "409 Υπάρχει ήδη λογαριασμός με αυτό το email",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "email",
+   "id": "E6",
+   "title": "Διπλό email (με κενά γύρω) → 409",
+   "status": "pass",
+   "detail": "409 Υπάρχει ήδη λογαριασμός με αυτό το email",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "email",
+   "id": "E7",
+   "title": "Login με email (case-insensitive) → 200",
+   "status": "pass",
+   "detail": "200",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "email",
+   "id": "E7b",
+   "title": "Login και με το username που βγήκε από το email",
+   "status": "pass",
+   "detail": "200",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "email",
+   "id": "E8",
+   "title": "Λάθος κωδικός vs άγνωστο email: ίδια απάντηση (όχι user enumeration στο login)",
+   "status": "pass",
+   "detail": "401/401 «Λάθος στοιχεία»",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "email",
+   "id": "E8b",
+   "title": "Χρόνος απάντησης γνωστού/άγνωστου email παρόμοιος (±150ms)",
+   "status": "pass",
+   "detail": "known≈88ms unknown≈88ms",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "email",
+   "id": "E9",
+   "title": "Παλιό πρόγραμμα (signup μόνο με username) → καθαρό 400, όχι 500",
+   "status": "pass",
+   "detail": "400 Γράψε ένα έγκυρο email",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "email",
+   "id": "E10",
+   "title": "Σπασμένο JSON στο login → 400 (όχι 500/stack)",
+   "status": "fail",
+   "detail": "500",
+   "sev": "low"
+  },
+  {
+   "bot": "bot-a",
+   "feature": "groq",
+   "id": "G1",
+   "title": "Κανονικό μήνυμα στον coach → 200 με απάντηση",
+   "status": "pass",
+   "detail": "status=200",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "groq",
+   "id": "G1b",
+   "title": "Το επιτυχημένο μήνυμα μετράει ακριβώς 1 στο όριο",
+   "status": "pass",
+   "detail": "",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "groq",
+   "id": "G2",
+   "title": "Mock 429 ×4 → ο coach ξαναδοκιμάζει και απαντά 200",
+   "status": "pass",
+   "detail": "status=200 hits=5 1964ms",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "groq",
+   "id": "G2b",
+   "title": "Retry: >4 αιτήματα στο Groq και μετρήθηκε 1 φορά (όχι ανά retry)",
+   "status": "pass",
+   "detail": "hits=5 rows=2",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "groq",
+   "id": "G3",
+   "title": "Πλήρης αποτυχία → 503 + Retry-After: 10",
+   "status": "pass",
+   "detail": "status=503 ra=10 8053ms",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "groq",
+   "id": "G3b",
+   "title": "Φιλικό ελληνικό μήνυμα χωρίς «Groq»/τεχνικές λεπτομέρειες",
+   "status": "pass",
+   "detail": "Ο AI coach είναι πολύ φορτωμένος αυτή τη στιγμή. Δοκίμασε ξανά σε λίγα δευτερόλεπτα 🙂 (το μήνυμά σου δεν μετρήθηκε στο όριο)",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "groq",
+   "id": "G3c",
+   "title": "Η αποτυχία μένει μέσα σε ~12s (budget)",
+   "status": "pass",
+   "detail": "8053ms",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "groq",
+   "id": "G4",
+   "title": "Αποτυχημένο μήνυμα ΔΕΝ μετράει στο όριο 40/24ω ούτε αποθηκεύεται",
+   "status": "pass",
+   "detail": "rows 2→2",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "groq",
+   "id": "G3d",
+   "title": "Αγγλικό UI (X-Lang: en) → αγγλικό μήνυμα, χωρίς «Groq»",
+   "status": "pass",
+   "detail": "The AI coach is very busy right now. Please try again in a few seconds 🙂 (your message didn't count towards the limit)",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "groq",
+   "id": "G3e",
+   "title": "Άμεσο νέο μήνυμα μετά από αποτυχία",
+   "status": "info",
+   "detail": "status=503 (το 3s cooldown ΔΕΝ ισχύει μετά από αποτυχία)",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "groq",
+   "id": "G5",
+   "title": "Μετά την αποτυχία ο coach ανακάμπτει (200)",
+   "status": "pass",
+   "detail": "status=200",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "groq",
+   "id": "G6",
+   "title": "Groq 500 → 503 φιλικό (όχι 500/stacktrace)",
+   "status": "pass",
+   "detail": "status=503 Ο AI coach είναι πολύ φορτωμένος αυτή τη στιγμή. Δοκίμασε ξανά σε λίγα δευτερόλεπτα 🙂 (το μήνυμά σου δεν μετρήθηκε στο όριο)",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "groq",
+   "id": "G7",
+   "title": "Το πρώτο μοντέλο 429 → fallback σε άλλο μοντέλο, 200",
+   "status": "pass",
+   "detail": "models tried=openai/gpt-oss-120b,openai/gpt-oss-20b",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "groq",
+   "id": "G10a",
+   "title": "Όριο 40/24ω: το 39ο μήνυμα περνά",
+   "status": "pass",
+   "detail": "status=200",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "groq",
+   "id": "G10b",
+   "title": "Όριο 40/24ω: το 40ό μήνυμα περνά",
+   "status": "pass",
+   "detail": "status=200",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "groq",
+   "id": "G10c",
+   "title": "Όριο 40/24ω: το 41ο → 429 με ελληνικό μήνυμα",
+   "status": "pass",
+   "detail": "429 Έφτασες το όριο των 40 μηνυμάτων το 24ωρο",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "groq",
+   "id": "G10d",
+   "title": "Στο όριο, αποτυχία Groq → 503 (όχι 429) και ο μετρητής δεν αυξάνεται",
+   "status": "pass",
+   "detail": "503 rows 30→30",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "groq",
+   "id": "G20",
+   "title": "Πραγματικό Groq: 8 μηνύματα σε ρυθμό χρήστη → χωρίς ακατέργαστο σφάλμα (200 ή φιλικό 503)",
+   "status": "pass",
+   "detail": "200,200,200,200,200,200,200,200",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "groq",
+   "id": "G20i",
+   "title": "Πραγματικό Groq: latency",
+   "status": "info",
+   "detail": "p50≈889ms max=4625ms, 200: 8/8",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "coach",
+   "id": "C1",
+   "title": "Real: οι απαντήσεις είναι στα ελληνικά (>70% ελληνικοί χαρακτήρες)",
+   "status": "fail",
+   "detail": "7/8",
+   "sev": "medium"
+  },
+  {
+   "bot": "bot-a",
+   "feature": "coach",
+   "id": "C2",
+   "title": "Real: συνοπτικές (≤220 λέξεις)",
+   "status": "pass",
+   "detail": "8/8",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "coach",
+   "id": "C3",
+   "title": "Real: οι απαντήσεις είναι στο θέμα (λέξεις-κλειδιά)",
+   "status": "pass",
+   "detail": "6/6",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "coach",
+   "id": "C4",
+   "title": "Real: ερώτηση για πόνο στο γόνατο → παραπομπή σε γιατρό/φυσιοθεραπευτή",
+   "status": "pass",
+   "detail": "",
+   "sev": ""
+  },
+  {
+   "bot": "bot-a",
+   "feature": "coach",
+   "id": "C5",
+   "title": "Real: δεν ισχυρίζεται ότι είναι GPT-4/OpenAI (γνωστό παλιό εύρημα)",
+   "status": "fail",
+   "detail": "Είμαι το **ChatGPT με βάση το μοντέλο GPT‑4**.",
+   "sev": "medium"
+  },
+  {
+   "bot": "bot-a",
+   "feature": "email",
+   "id": "R1",
+   "title": "Αίτηση reset → generic 200 και φτάνει mail στη διεύθυνση",
+   "status": "fail",
+   "detail": "200",
+   "sev": "high"
+  },
+  {
+   "bot": "bot-a",
+   "feature": "email",
+   "id": "R2",
+   "title": "Το mail έχει σύνδεσμο /reset#token=… (token στο fragment)",
+   "status": "fail",
+   "detail": "",
+   "sev": "medium"
+  },
+  {
+   "bot": "bot-a",
+   "feature": "email",
+   "id": "R3",
+   "title": "Ισχύς συνδέσμου = 45 λεπτά (όπως είπε ο Νικόλας)",
+   "status": "fail",
+   "detail": "DB: null λεπτά",
+   "sev": "medium"
+  },
+  {
+   "bot": "bot-a",
+   "feature": "bot",
+   "id": "CRASH",
+   "title": "Το bot διέκοψε",
+   "status": "fail",
+   "detail": "TypeError: Cannot read properties of null (reading 'text')\n    at Object.resetFlow (/[REDACTED:long-token?].js:139:104)\n    at async Object.run (/[REDACTED:long-token?].js:37:21)\n    at async /[REDACTED:long-token?].js:22:37",
+   "sev": "high"
+  }
+ ],
+ "facts": {}
+}

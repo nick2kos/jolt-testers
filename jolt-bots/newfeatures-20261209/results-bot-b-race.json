@@ -1,0 +1,18 @@
+{
+ "bot": "bot-b-race",
+ "rows": [
+  {
+   "bot": "bot-b-race",
+   "feature": "groq",
+   "id": "G11c",
+   "title": "Race «ένα μήνυμα τη φορά»: 25 διπλά κλικ και 10 τριπλά ταυτόχρονα → ποτέ >1 κλήση στο Groq",
+   "status": "fail",
+   "detail": "διπλό κλικ με 2 επιτυχίες: 23/25, τριπλό: 9/10",
+   "sev": "medium"
+  }
+ ],
+ "facts": {
+  "raceDbl": 23,
+  "raceTrip": 9
+ }
+}

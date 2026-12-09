@@ -1,0 +1,5 @@
+Jolt on :3422 · push off · USDA key set (40 chars)
+DB ok as fitapp_app
+USDA probe ok 20 items
+photo_estimate {"uid":176,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2166,"completion_tokens":178,"total_tokens":2344,"attempts":1,"retries":0,"latency_ms":1555,"image_bytes":178102,"day":"2026-12-09","items":1,"matched":1}
+photo_estimate {"uid":181,"model":"qwen/qwen3.8-27b","outcome":"ok","counted":true,"stored":"db","prompt_tokens":2166,"completion_tokens":555,"total_tokens":2721,"attempts":1,"retries":0,"latency_ms":2103,"image_bytes":116162,"day":"2026-12-09","items":5,"matched":4}
